@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "SmartCart",
+    "slug": "t",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.ritwik.smartcart"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "smartcart",
+    "plugins": [
+      "expo-router",
+      "expo-status-bar"
+    ]
+  }
+}
